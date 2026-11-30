@@ -86,7 +86,7 @@
     "start": "2027-05-03",
     "end": "2027-05-07",
     "submission_requirements": "<a href=\"https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas_2027_template.zip\">own format</a>, 8 pages main track, 4 pages Blue Sky ideas;<br> first deadline/notification for main track, second for Blue Sky ideas",
-    "remarks": "",
+    "remarks": "<a href=\"https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/\" target=\"_blank\">Separate AAAI fast track</a>: 11 December 2026 AoE, for relevant papers rejected from the AAAI Main Technical Track with all human review scores at least 5",
     "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
     "notification": [
       {
@@ -120,7 +120,7 @@
     "start": "2027-02-22",
     "end": "2027-02-24",
     "submission_requirements": "<a href=\"https://www.siam.org/media/pjyhr3du/siamproceedingsmacros_022425.zip\">SIAM</a>, 12 pages excluding references",
-    "remarks": "",
+    "remarks": "<a href=\"https://www.siam.org/conferences-events/siam-conferences/acda27/\" target=\"_blank\">Travel grant applications</a> due 30 November 2026",
     "url": "https://www.siam.org/conferences-events/siam-conferences/acda27/",
     "notification": [
       {
@@ -476,8 +476,8 @@
     "start": "2027-06-14",
     "end": "2027-06-18",
     "submission_requirements": "",
-    "remarks": "<a href=\"llncs2e.zip\">LNCS</a> proceedings",
-    "url": "https://www.math.aau.at/AofA/meetings/",
+    "remarks": "Informal workshop; preregistration open on the workshop site",
+    "url": "https://ligm.univ-eiffel.fr/~juge/aofa2027/index.html",
     "notification": [],
     "final_version": [],
     "early_registration": []
@@ -761,7 +761,7 @@
     "start": "2027-08-22",
     "end": "2027-08-25",
     "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, \n16 pages regular, \n10 pages short, both excluding references; co-located with <a href=\"https://fscd-cade.science.ru.nl/\" target=\"_blank\">FSCD</a>",
-    "remarks": "workshops 21 and 26 August 2027",
+    "remarks": "workshops 21 and 26 August 2027; <a href=\"https://fscd-cade.science.ru.nl/calls/workshops-and-tutorials\" target=\"_blank\">Joint workshop/tutorial proposals</a> due 4 December 2026 AoE",
     "url": "https://fscd-cade.science.ru.nl/",
     "notification": [
       {
@@ -883,7 +883,7 @@
     "start": "2027-06-14",
     "end": "2027-06-18",
     "submission_requirements": "",
-    "remarks": "",
+    "remarks": "<a href=\"https://mathmatters.cms.math.ca/en/article/canadam-2027-second-announcement-and-callo-fr-participation-deuxieme-annonce-et-appel-a-participation/\" target=\"_blank\">Registration</a>: early deadline 26 April 2027 AoE; general registration closes 25 May 2027",
     "url": "https://canadam.ca/2027/",
     "notification": [
       {
@@ -896,7 +896,12 @@
       }
     ],
     "final_version": [],
-    "early_registration": []
+    "early_registration": [
+      {
+        "label": "early registration",
+        "date": "2027-04-26"
+      }
+    ]
   },
   {
     "acronym": "CAV",
@@ -1166,14 +1171,24 @@
     "city": "Jinan",
     "country": "China",
     "timezone": "Asia/Shanghai",
-    "deadlines": [],
+    "deadlines": [
+      {
+        "label": "full-paper submission",
+        "date": "2027-03-07"
+      }
+    ],
     "start": "2027-07-03",
     "end": "2027-07-04",
-    "submission_requirements": "",
-    "remarks": "",
+    "submission_requirements": "<a href=\"https://www.eaglelogic.org/clar2027/submissions/\" target=\"_blank\">LNCS</a>, 16 pages excluding references",
+    "remarks": "<a href=\"https://www.eaglelogic.org/clar2027/cfp/\" target=\"_blank\">Paper submission</a> deadline is AoE",
     "url": "https://www.eaglelogic.org/clar2027/home/",
     "notification": [],
-    "final_version": [],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-06-03"
+      }
+    ],
     "early_registration": []
   },
   {
@@ -1428,7 +1443,7 @@
     "start": "2027-06-01",
     "end": "2027-06-04",
     "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 15 pages long, 8 pages short, both excluding references",
-    "remarks": "",
+    "remarks": "<a href=\"https://sites.google.com/view/cpaior2027/call-for-papers\" target=\"_blank\">Rebuttal</a>: 26–29 January 2027 AoE; separate extended-abstract submission due 25 March 2027",
     "url": "https://sites.google.com/view/cpaior2027/",
     "notification": [
       {
@@ -1645,7 +1660,7 @@
     "start": "2027-01-25",
     "end": "2027-01-29",
     "submission_requirements": "",
-    "remarks": "",
+    "remarks": "Main conference 26–29 January 2027; satellite events 25–26 January 2027; Final version deadline is AoE",
     "url": "https://csl2027.github.io/",
     "notification": [
       {
@@ -1656,7 +1671,7 @@
     "final_version": [
       {
         "label": "final version",
-        "date": "2026-11-12"
+        "date": "2026-11-19"
       }
     ],
       "early_registration": [
@@ -2088,16 +2103,26 @@
   {
     "acronym": "EC",
     "name": "Economics and Computation",
-    "city": "",
-    "country": "",
-    "timezone": "",
-    "deadlines": [],
-    "start": "",
-    "end": "",
+    "city": "Chicago, Illinois",
+    "country": "USA",
+    "timezone": "America/Chicago",
+    "deadlines": [
+      {
+        "label": "full paper and mandatory summary submission",
+        "date": "2027-02-04"
+      }
+    ],
+    "start": "2027-07-12",
+    "end": "2027-07-16",
     "submission_requirements": "",
-    "remarks": "",
-    "url": "",
-    "notification": [],
+    "remarks": "<a href=\"https://ec27.sigecom.org/call-for-contributions-acm/papers/\" target=\"_blank\">Paper and mandatory summary</a> due at 23:59 AoE",
+    "url": "https://ec27.sigecom.org/",
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2027-05-03"
+      }
+    ],
     "final_version": [],
     "early_registration": []
   },
@@ -2116,7 +2141,7 @@
     "start": "2027-10-02",
     "end": "2027-10-07",
     "submission_requirements": "",
-    "remarks": "",
+    "remarks": "<a href=\"https://ecai2027.org/\" target=\"_blank\">Rebuttal</a>: 15–18 June 2027",
     "url": "https://ecai2027.org/",
     "notification": [
       {
@@ -2134,15 +2159,15 @@
   {
     "acronym": "ECCO",
     "name": "European Chapter on Combinatorial Optimization",
-    "city": "",
-    "country": "",
-    "timezone": "",
+    "city": "Edinburgh, Scotland",
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
     "deadlines": [],
-    "start": "",
-    "end": "",
+    "start": "2027-06-23",
+    "end": "2027-06-25",
     "submission_requirements": "",
-    "remarks": "",
-    "url": "",
+    "remarks": "Joint EURO/ALIO/ECCO meeting",
+    "url": "https://www.euro-online.org/web/pages/460/",
     "notification": [],
     "final_version": [],
     "early_registration": []
@@ -2150,15 +2175,32 @@
   {
     "acronym": "ECMFA",
     "name": "European Conference on Modelling Foundations and Applications",
-    "city": "",
-    "country": "",
-    "timezone": "",
-    "deadlines": [],
+    "city": "Pisa",
+    "country": "Italy",
+    "timezone": "Europe/Rome",
+    "deadlines": [
+      {
+        "label": "round 1 abstract submission",
+        "date": "2026-12-04"
+      },
+      {
+        "label": "round 1 full-paper submission",
+        "date": "2026-12-11"
+      },
+      {
+        "label": "round 2 abstract submission",
+        "date": "2027-02-26"
+      },
+      {
+        "label": "round 2 full-paper submission",
+        "date": "2027-03-05"
+      }
+    ],
     "start": "",
     "end": "",
     "submission_requirements": "",
-    "remarks": "",
-    "url": "https://conf.researchr.org/series/ecmfa",
+    "remarks": "All submission deadlines are AoE; part of <a href=\"https://conf.researchr.org/home/staf-2027\" target=\"_blank\">STAF 2027</a>; ECMFA meeting dates TBA",
+    "url": "https://conf.researchr.org/home/ecmfa-2027",
     "notification": [],
     "final_version": [],
     "early_registration": []
@@ -2353,7 +2395,7 @@
     "start": "2027-04-10",
     "end": "2027-04-15",
     "submission_requirements": "Research papers: no page limit at submission (LNCS, PACMPL, or TOPLAS); camera-ready in LNCS, up to 25 pages excluding bibliography. Experience reports and fresh perspectives: LNCS, up to 15 pages excluding bibliography at both stages.",
-    "remarks": "part of <a href=\"https://etaps.org/2027/\" target=\"_blank\">ETAPS</a>",
+    "remarks": "part of <a href=\"https://etaps.org/2027/\" target=\"_blank\">ETAPS</a>; <a href=\"https://www.etaps.org/2027/cfp/\" target=\"_blank\">Rebuttal</a>: 7–9 December 2026 AoE (round 2)",
     "url": "https://etaps.org/2027/conferences/esop/",
     "notification": [
       {
@@ -2404,7 +2446,7 @@
     "start": "2027-04-10",
     "end": "2027-04-15",
     "submission_requirements": "",
-    "remarks": "",
+    "remarks": "<a href=\"https://www.etaps.org/2027/cfp/\" target=\"_blank\">Rebuttal</a>: 7–9 December 2026 AoE (ESOP round 2, FoSSaCS and TACAS; not iFS)",
     "url": "https://etaps.org/2027/",
     "notification": [
       {
@@ -2493,7 +2535,7 @@
     "start": "2027-04-07",
     "end": "2027-04-09",
     "submission_requirements": "<a href=\"https://eurocg2027.on.liu.se/resources/EuroCG2027.zip\">own format</a>, 175 lines of text, excluding title and references",
-    "remarks": "",
+    "remarks": "<a href=\"https://eurocg2027.on.liu.se/call-for-contribution/\" target=\"_blank\">Registration closes</a> at 23:59 AoE",
     "url": "https://eurocg2027.on.liu.se/",
     "notification": [
       {
@@ -2513,8 +2555,8 @@
         "date": "2027-03-17"
       },
       {
-        "label": "regitration ends",
-        "date": "2027-03-31"
+        "label": "registration closes",
+        "date": "2027-03-28"
       }
     ]
   },
@@ -2533,7 +2575,7 @@
     "start": "2027-08-23",
     "end": "2027-08-27",
     "submission_requirements": "5 A4 pages excluding references",
-    "remarks": "",
+    "remarks": "<a href=\"https://www.mis.mpg.de/events/series/european-conference-on-combinatorics-graph-theory-and-applications-eurocomb27\" target=\"_blank\">Late registration</a> closes 12 August 2027",
     "url": "https://www.mis.mpg.de/events/series/european-conference-on-combinatorics-graph-theory-and-applications-eurocomb27",
     "notification": [
       {
@@ -2930,17 +2972,17 @@
     "deadlines": [
       {
         "label": "paper registration",
-        "date": "2026-11-23"
+        "date": "2026-11-30"
       },
       {
         "label": "paper submission",
-        "date": "2026-11-30"
+        "date": "2026-12-06"
       }
     ],
     "start": "2027-01-25",
     "end": "2027-01-26",
     "submission_requirements": "<a href=\"https://style.eptcs.org/\" target=\"_blank\">EPTCS</a>, 10 pages extended abstracts, 5 pages short abstracts",
-    "remarks": "satellite of CSL 2027",
+    "remarks": "satellite of <a href=\"https://csl2027.github.io/\" target=\"_blank\">CSL 2027</a>; Both <a href=\"https://fics2027.codeberg.page/cfp/\" target=\"_blank\">submission deadlines</a> are AoE",
     "url": "https://fics2027.codeberg.page/",
     "notification": [
       {
@@ -3255,7 +3297,7 @@
     "start": "2027-04-10",
     "end": "2027-04-15",
     "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 18 pages regular; part of <a href=\"https://etaps.org/2027/\" target=\"_blank\">ETAPS</a>",
-    "remarks": "Camera-ready deadline is AoE.",
+    "remarks": "Camera-ready deadline is AoE.; <a href=\"https://www.etaps.org/2027/cfp/\" target=\"_blank\">Rebuttal</a>: 7–9 December 2026 AoE",
     "url": "https://etaps.org/2027/conferences/fossacs/",
     "notification": [
       {
@@ -3322,7 +3364,7 @@
     "start": "2027-08-23",
     "end": "2027-08-26",
     "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, 15 pages; co-located with <a href=\"https://fscd-cade.science.ru.nl/\" target=\"_blank\">CADE</a>",
-    "remarks": "workshops 22 and 27 August 2027; co-located with <a href=\"https://fscd-cade.science.ru.nl/\" target=\"_blank\">CADE</a>",
+    "remarks": "workshops 21 and 22 August 2027 (27 August only as a fallback); co-located with <a href=\"https://fscd-cade.science.ru.nl/\" target=\"_blank\">CADE</a>; <a href=\"https://fscd-cade.science.ru.nl/calls/workshops-and-tutorials\" target=\"_blank\">Joint workshop/tutorial proposals</a> due 4 December 2026 AoE",
     "url": "https://fscd-cade.science.ru.nl/",
     "notification": [
       {
@@ -3476,7 +3518,7 @@
     "start": "2027-07-12",
     "end": "2027-07-16",
     "submission_requirements": "<a href=\"https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip\" target=\"_blank\">ACMart</a>, <b>double-blind</b>, 8 pages excluding references full",
-    "remarks": "",
+    "remarks": "<a href=\"https://gecco-2027.sigevo.org/Call%2Bfor%2BPapers\" target=\"_blank\">Poster-only submission</a> by 25 January 2027, 4 pages including references, no advance abstract; presenter registration by 10 May 2027; <a href=\"https://gecco-2027.sigevo.org/Competition%2BProposals\" target=\"_blank\">Competition proposals</a> due 15 December 2026 AoE, decisions 8 January 2027 AoE",
     "url": "https://gecco-2027.sigevo.org/",
     "notification": [
       {
@@ -3636,7 +3678,7 @@
     ],
     "start": "2027-06-27",
     "end": "2027-07-02",
-    "submission_requirements": "<a href=\"https://aaai.org/authorkit27/\" target=\"_blank\">AAAI</a>, 8 pages long, 4 pages short, both excluding references",
+    "submission_requirements": "<a href=\"https://aaai.org/authorkit27/\" target=\"_blank\">AAAI</a>, 8 pages long, 4 pages short, both excluding references; <b>double-blind</b>, including any supplementary material",
     "remarks": "",
     "url": "https://icaps27.icaps-conference.org/",
     "notification": [
@@ -4148,7 +4190,7 @@
     "start": "2027-08-07",
     "end": "2027-08-13",
     "submission_requirements": "<a href=\"https://www.ijcai.org/authors_kit\" target=\"_blank\">own format</a>, 7 pages body + 2 pages references",
-    "remarks": "",
+    "remarks": "<a href=\"https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/\" target=\"_blank\">Main track</a>: author information due 11 January 2027; payment for non-primary papers due 18 January 2027; both AoE",
     "url": "https://2027.ijcai.org/",
     "notification": [
       {
@@ -4518,12 +4560,21 @@
     "city": "Tsukuba",
     "country": "Japan",
     "timezone": "Asia/Tokyo",
-    "deadlines": [],
-    "start": "",
-    "end": "",
+    "deadlines": [
+      {
+        "label": "abstract submission",
+        "date": "2027-01-16"
+      },
+      {
+        "label": "full-paper submission",
+        "date": "2027-01-23"
+      }
+    ],
+    "start": "2027-07-12",
+    "end": "2027-07-15",
     "submission_requirements": "",
-    "remarks": "",
-    "url": "https://issac-conference.org/",
+    "remarks": "<a href=\"https://www.issac-conference.org/2027/calls/ISSAC27-CFP-1.txt\" target=\"_blank\">Call for papers</a> lists the submission dates without a cutoff time",
+    "url": "https://www.issac-conference.org/2027/",
     "notification": [],
     "final_version": [],
     "early_registration": []
@@ -4547,7 +4598,7 @@
     "start": "2027-01-12",
     "end": "2027-01-15",
     "submission_requirements": "<b>double-blind</b>, no page limit but only first 10 pages read",
-    "remarks": "",
+    "remarks": "<a href=\"https://sites.google.com/view/itcs2027/home\" target=\"_blank\">Registration waiver requests</a> for students and postdocs before 2 December 2026",
     "url": "https://itcs-conf.org/",
     "notification": [
       {
@@ -4582,7 +4633,7 @@
     "start": "2027-08-03",
     "end": "2027-08-06",
       "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, 16 pages regular, 6 pages short, both excluding references",
-    "remarks": "",
+    "remarks": "<a href=\"https://itp-conference-2027.github.io/call-for/workshops.html\" target=\"_blank\">Workshop/tutorial proposals</a> due 14 January 2027; workshops and tutorials 2 and 7 August 2027",
     "url": "https://itp-conference-2027.github.io/",
     "notification": [
       {
@@ -4685,7 +4736,7 @@
     "start": "2027-06-21",
     "end": "2027-06-25",
     "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>double-blind</b>, 12 pages excluding references",
-    "remarks": "",
+    "remarks": "Main conference 21–23 June 2027; workshop 24–25 June 2027",
     "url": "https://kam.mff.cuni.cz/conferences/iwoca27/",
     "notification": [
       {
@@ -5709,7 +5760,7 @@
     "start": "2027-06-21",
     "end": "2027-06-25",
     "submission_requirements": "",
-    "remarks": "",
+    "remarks": "<a href=\"https://www.podc.org/podc2027/call-for-workshops-and-tutorials/\" target=\"_blank\">Workshop/tutorial proposals</a>: 15 December 2026 and 28 February 2027, both AoE",
     "url": "https://www.podc.org/podc2027/",
     "notification": [],
     "final_version": [],
@@ -5928,7 +5979,7 @@
     "start": "2027-08-25",
     "end": "2027-08-27",
     "submission_requirements": "<a href=\"https://ieee-org.widen.net/content/t4f4hdfmwu/original/IEEEtranBST2.zip\">IEEE</a>, <b>double-blind</b>, 10 pages regular, 6 pages short",
-    "remarks": "",
+    "remarks": "<a href=\"https://www.pstnet.ca/pst2027/callforworkshops.html\" target=\"_blank\">Workshop proposals</a> due 15 December 2026; <a href=\"https://www.pstnet.ca/pst2027/callforphdthesis.html\" target=\"_blank\">PhD thesis competition</a> submissions due 20 April 2027",
     "url": "https://www.pstnet.ca/pst2027/",
     "notification": [
       {
@@ -6025,13 +6076,13 @@
     ],
     "start": "2027-08-16",
     "end": "2027-08-20",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 16 pages excluding references",
+    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 16 pages excluding references and the AI disclosure",
     "remarks": "",
     "url": "https://ramics-conf.github.io/2027/",
     "notification": [
       {
         "label": "notification",
-        "date": "2027-03-27"
+        "date": "2027-03-26"
       }
     ],
     "final_version": [
@@ -6302,8 +6353,8 @@
     ],
     "start": "2027-06-30",
     "end": "2027-07-02",
-    "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>,\n15 pages excluding references regular, \n5 pages + \n1 page references brief announcements",
-    "remarks": "",
+    "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>,\n15 pages excluding references regular, \n5 pages + \n1 page references brief announcements; <b>double-blind</b>",
+    "remarks": "<a href=\"https://easychair.org/cfp/SAND2027\" target=\"_blank\">Rejected regular papers</a> are considered for brief announcements unless authors opt out on the first page",
     "url": "https://sand2027.cs.upb.de/",
     "notification": [
       {
@@ -6914,7 +6965,7 @@
     "start": "2027-06-05",
     "end": "2027-06-11",
     "submission_requirements": "<a href=\"https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip\" target=\"_blank\">ACMart</a>, 10 pages regular, 3 pages brief announcements, both excluding references; two submission cycles",
-    "remarks": "",
+    "remarks": "Part of <a href=\"https://fcrc.acm.org/\" target=\"_blank\">FCRC 2027</a>; see the <a href=\"https://spaa.acm.org/spaa-2027-call-for-papers/\" target=\"_blank\">official call</a> for Cycle 2",
     "url": "https://spaa.acm.org/",
     "notification": [
       {
@@ -7048,7 +7099,7 @@
     "start": "2027-03-08",
     "end": "2027-03-12",
     "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, \n15 pages excluding references",
-    "remarks": "",
+    "remarks": "<a href=\"https://events.gwdg.de/event/1460/\" target=\"_blank\">Rebuttal</a>: 30 November–2 December 2026 AoE",
     "url": "https://events.gwdg.de/event/1460/",
     "notification": [
       {
@@ -7062,15 +7113,15 @@
   {
     "acronym": "STAF",
     "name": "Software Technologies: Applications and Foundations",
-    "city": "",
-    "country": "",
-    "timezone": "",
+    "city": "Pisa",
+    "country": "Italy",
+    "timezone": "Europe/Rome",
     "deadlines": [],
-    "start": "",
-    "end": "",
+    "start": "2027-07-06",
+    "end": "2027-07-09",
     "submission_requirements": "",
     "remarks": "",
-    "url": "",
+    "url": "https://conf.researchr.org/home/staf-2027",
     "notification": [],
     "final_version": [],
     "early_registration": []
@@ -7158,7 +7209,7 @@
     "start": "2027-09-29",
     "end": "2027-10-01",
     "submission_requirements": "",
-    "remarks": "co-located with <a href=\"https://tableaux-frocos27.lis-lab.fr/frocos/index.html\" target=\"_blank\">FroCoS 2027</a>",
+    "remarks": "co-located with <a href=\"https://tableaux-frocos27.lis-lab.fr/frocos/index.html\" target=\"_blank\">FroCoS 2027</a>; <a href=\"https://resources.illc.uva.nl/LogicList/newsitem.php?id=12683\" target=\"_blank\">Workshop proposals</a> due 15 January 2027 AoE",
     "url": "https://tableaux-frocos27.lis-lab.fr/tableaux/",
     "notification": [],
     "final_version": [],
@@ -7179,7 +7230,7 @@
     "start": "2027-04-10",
     "end": "2027-04-15",
     "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 18 pages regular, 6 pages tool demonstrations; part of <a href=\"https://etaps.org/2027/\" target=\"_blank\">ETAPS</a>",
-    "remarks": "",
+    "remarks": "<a href=\"https://www.etaps.org/2027/cfp/\" target=\"_blank\">Rebuttal</a>: 7–9 December 2026 AoE",
     "url": "https://etaps.org/2027/conferences/tacas/",
     "notification": [
       {
@@ -7405,7 +7456,7 @@
     "start": "2027-06-07",
     "end": "2027-06-11",
     "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, 2 pages; post-proceedings",
-    "remarks": "",
+    "remarks": "<a href=\"https://types2027.uniud.it/registration/\" target=\"_blank\">Late registration</a> closes 17 May 2027",
     "url": "https://types2027.uniud.it/",
     "notification": [
       {
