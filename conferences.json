@@ -2290,7 +2290,7 @@
     "start": "2026-12-19",
     "end": "2026-12-20",
     "submission_requirements": "",
-    "remarks": "",
+    "remarks": "registration deadline for each accepted paper",
     "url": "https://eisa.sptagelab.org/2026/",
     "notification": [
       {
@@ -2304,7 +2304,12 @@
         "date": "2026-11-30"
       }
     ],
-    "early_registration": []
+      "early_registration": [
+          {
+              "label": "registration",
+              "date": "2026-12-10"
+          }
+      ]
   },
   {
     "acronym": "EMAS",
@@ -2651,7 +2656,12 @@
       }
     ],
     "final_version": [],
-    "early_registration": []
+      "early_registration": [
+          {
+              "label": "early registration",
+              "date": "2027-02-24"
+          }
+      ]
   },
   {
     "acronym": "EvoAPPS",
@@ -2677,7 +2687,12 @@
       }
     ],
     "final_version": [],
-    "early_registration": []
+      "early_registration": [
+          {
+              "label": "early registration",
+              "date": "2027-02-24"
+          }
+      ]
   },
   {
     "acronym": "EvoCOP",
@@ -2703,7 +2718,12 @@
       }
     ],
     "final_version": [],
-    "early_registration": []
+      "early_registration": [
+          {
+              "label": "early registration",
+              "date": "2027-02-24"
+          }
+      ]
   },
   {
     "acronym": "EvoLearn",
@@ -2729,7 +2749,12 @@
       }
     ],
     "final_version": [],
-    "early_registration": []
+      "early_registration": [
+          {
+              "label": "early registration",
+              "date": "2027-02-24"
+          }
+      ]
   },
   {
     "acronym": "EvoMUSART",
@@ -2755,7 +2780,12 @@
       }
     ],
     "final_version": [],
-    "early_registration": []
+      "early_registration": [
+          {
+              "label": "early registration",
+              "date": "2027-02-24"
+          }
+      ]
   },
   {
     "acronym": "EvoStar",
