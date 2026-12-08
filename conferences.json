@@ -1132,9 +1132,9 @@
     ],
     "start": "2027-06-07",
     "end": "2027-06-11",
-    "submission_requirements": "",
+      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 12 pages",
     "remarks": "",
-    "url": "https://www.cca-net.de/events.php",
+    "url": "https://cie.info.uvt.ro/",
     "notification": [
       {
         "label": "notification",
