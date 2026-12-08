@@ -2198,11 +2198,25 @@
     ],
     "start": "",
     "end": "",
-    "submission_requirements": "",
+      "submission_requirements": "<a href=\"https://www.jot.fm/templates/jot.zip\" target=\"_blank\">JOT format</a>, 14 pages",
     "remarks": "All submission deadlines are AoE; part of <a href=\"https://conf.researchr.org/home/staf-2027\" target=\"_blank\">STAF 2027</a>; ECMFA meeting dates TBA",
     "url": "https://conf.researchr.org/home/ecmfa-2027",
-    "notification": [],
-    "final_version": [],
+      "notification": [
+          {
+              "label": "1st notification",
+              "date": "2027-04-16"
+          },
+          {
+              "label": "2nd notification",
+              "date": "2027-05-28"
+          }
+      ],
+      "final_version": [
+          {
+              "label": "final version",
+              "date": "2027-06-11"
+          }
+      ],
     "early_registration": []
   },
   {
