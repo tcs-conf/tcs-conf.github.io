@@ -198,6 +198,37 @@
     ]
   },
   {
+    "acronym": "AILA",
+    "name": "Artificial Intelligence Logic and Applications",
+    "city": "Belfast",
+    "country": "United Kingdom",
+    "timezone": "Europe/London",
+    "deadlines": [
+      {
+        "label": "paper submission",
+        "date": "2026-11-15"
+      }
+    ],
+    "start": "2027-04-08",
+    "end": "2027-04-10",
+    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 15 pages excluding references",
+    "remarks": "",
+    "url": "http://ailasym.com/AILA2027/AILA2027.html",
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2027-01-10"
+      }
+    ],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-01-25"
+      }
+    ],
+    "early_registration": []
+  },
+  {
     "acronym": "AiML",
     "name": "Advances in Modal Logic",
     "city": "",
@@ -955,7 +986,7 @@
     "final_version": [],
     "early_registration": []
   },
-    {
+  {
         "acronym": "CCC",
         "name": "Computational Complexity Conference",
         "city": "Seattle, Washington",
@@ -2553,7 +2584,7 @@
     ],
     "start": "2027-04-07",
     "end": "2027-04-09",
-    "submission_requirements": "<a href=\"https://eurocg2027.on.liu.se/resources/EuroCG2027.zip\">own format</a>, 175 lines of text, excluding title and references",
+    "submission_requirements": "<a href=\"https://eurocg2027.on.liu.se/resources/EuroCG2027.zip\">own format</a>, 175 lines of text, excluding the title, references, and a clearly marked appendix",
     "remarks": "<a href=\"https://eurocg2027.on.liu.se/call-for-contribution/\" target=\"_blank\">Registration closes</a> at 23:59 AoE",
     "url": "https://eurocg2027.on.liu.se/",
     "notification": [
@@ -2950,7 +2981,7 @@
     ],
     "start": "2027-09-22",
     "end": "2027-09-24",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 12 pages",
+    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>single-blind</b>, 12 pages including references and excluding a clearly marked appendix",
     "remarks": "",
     "url": "https://dcti.ucv.ro/fct2027/",
     "notification": [
@@ -3257,6 +3288,41 @@
     "early_registration": []
   },
   {
+    "acronym": "FormaliSE",
+    "name": "Formal Methods in Software Engineering",
+    "city": "Dublin",
+    "country": "Ireland",
+    "timezone": "Europe/Dublin",
+    "deadlines": [
+      {
+        "label": "abstract submission",
+        "date": "2026-10-30"
+      },
+      {
+        "label": "full-paper submission",
+        "date": "2026-11-06"
+      }
+    ],
+    "start": "2027-04-26",
+    "end": "2027-04-27",
+    "submission_requirements": "<a href=\"https://ieee-org.widen.net/content/ssylclqqfn/original/conference-latex-template.zip\">IEEE</a>,\n            10 pages + 2p refs full or experience report,\n            4 pages + 1p refs research ideas,<br>\n            5 pages + 1p refs vision ideas,\n            4 pages tool demo",
+    "remarks": "",
+    "url": "https://2027.formalise.org/",
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2027-01-11"
+      }
+    ],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-01-29"
+      }
+    ],
+    "early_registration": []
+  },
+  {
     "acronym": "FORMATS",
     "name": "Formal Modeling and Analysis of Timed Systems",
     "city": "Liverpool",
@@ -3420,6 +3486,41 @@
       {
         "label": "final version",
         "date": "2027-07-10"
+      }
+    ],
+    "early_registration": []
+  },
+  {
+    "acronym": "FSEN",
+    "name": "Fundamentals of Software Engineering",
+    "city": "Enschede",
+    "country": "Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "deadlines": [
+      {
+        "label": "abstract submission",
+        "date": "2026-11-02"
+      },
+      {
+        "label": "full-paper submission",
+        "date": "2026-11-11"
+      }
+    ],
+    "start": "2027-05-24",
+    "end": "2027-05-25",
+    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 16 pages full, 6 pages short, both excluding references",
+    "remarks": "",
+    "url": "https://conf.researchr.org/home/fsen-2027",
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2026-12-18"
+      }
+    ],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-02-22"
       }
     ],
     "early_registration": []
@@ -3693,7 +3794,7 @@
     "start": "2027-07-05",
     "end": "2027-07-09",
     "submission_requirements": "<b>valid only for Track B:</b> <a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, no page limit; two submission cycles",
-    "remarks": "Round 2 for Track B (the only round for Track A): deadline TBA. The 8 December notification is for Track B round 1.",
+    "remarks": "Round 2 for Track B (the only round for Track A): deadline TBA. The 8 December notification is for Track B round 1. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027 at 23:59 AoE, decisions 1 March 2027; workshops 4 July 2027",
     "url": "https://icalp.uj.edu.pl/",
     "notification": [
       {
@@ -4801,7 +4902,7 @@
     "start": "2027-06-21",
     "end": "2027-06-25",
     "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>double-blind</b>, 12 pages excluding references",
-    "remarks": "Main conference 21–23 June 2027; workshop 24–25 June 2027",
+    "remarks": "Main conference 21–23 June 2027; workshop 24–25 June 2027; <a href=\"https://kam.mff.cuni.cz/conferences/iwoca27/\" target=\"_blank\">Late registration</a> closes 15 June 2027",
     "url": "https://kam.mff.cuni.cz/conferences/iwoca27/",
     "notification": [
       {
@@ -5502,6 +5603,46 @@
     ]
   },
   {
+    "acronym": "NeurIPS",
+    "name": "Conference on Neural Information Processing Systems",
+    "city": "Sydney",
+    "country": "Australia",
+    "timezone": "Australia/Sydney",
+    "deadlines": [
+      {
+        "label": "abstract submission",
+        "date": "2026-05-04"
+      },
+      {
+        "label": "full-paper submission",
+        "date": "2026-05-06"
+      }
+    ],
+    "start": "2026-12-06",
+    "end": "2026-12-12",
+    "submission_requirements": "<a href=\"https://neurips.cc/Conferences/2026/MainTrackHandbook\" target=\"_blank\">NeurIPS LaTeX format</a>, <b>double-blind</b>, 9 content pages excluding references, optional technical appendices, and the mandatory checklist",
+    "remarks": "Sydney is the main site, with satellites in Atlanta and Paris; main conference sessions in Sydney 8–10 December 2026; <a href=\"https://neurips.cc/Conferences/2026/Dates\" target=\"_blank\">main-track deadlines</a> are AoE",
+    "url": "https://neurips.cc/Conferences/2026",
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2026-09-24"
+      }
+    ],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2026-11-06"
+      }
+    ],
+    "early_registration": [
+      {
+        "label": "early registration",
+        "date": "2026-10-30"
+      }
+    ]
+  },
+  {
     "acronym": "NFM",
     "name": "NASA Formal Methods",
     "city": "Houston, Texas",
@@ -5762,10 +5903,20 @@
     "start": "2027-06-21",
     "end": "2027-06-25",
     "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, \n20 pages regular, \n10 pages tool, both excluding references",
-    "remarks": "",
+    "remarks": "<a href=\"https://lists.seas.upenn.edu/pipermail/types-announce/2026/012774.html\" target=\"_blank\">Call for papers</a>: both January submission deadlines are AoE; workshops and tutorials 21–22 June 2027; main conference 23–25 June 2027",
     "url": "https://petrinets2027.inria.fr/",
-    "notification": [],
-    "final_version": [],
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2027-03-08"
+      }
+    ],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-03-22"
+      }
+    ],
     "early_registration": []
   },
   {
@@ -6573,7 +6724,7 @@
     "notification": [
       {
         "label": "notification",
-        "date": "2028-04-28"
+        "date": "2026-05-08"
       }
     ],
     "final_version": [
@@ -6661,8 +6812,18 @@
     "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, 12 pages + 5 pages appendix excluding references",
     "remarks": "",
     "url": "https://sea2027.iti.kit.edu/",
-    "notification": [],
-    "final_version": [],
+    "notification": [
+      {
+        "label": "notification",
+        "date": "2027-04-14"
+      }
+    ],
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-05-11"
+      }
+    ],
     "early_registration": []
   },
   {
@@ -7038,8 +7199,8 @@
     ],
     "start": "2027-06-05",
     "end": "2027-06-11",
-    "submission_requirements": "<a href=\"https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip\" target=\"_blank\">ACMart</a>, 10 pages regular, 3 pages brief announcements, both excluding references; two submission cycles",
-    "remarks": "Part of <a href=\"https://fcrc.acm.org/\" target=\"_blank\">FCRC 2027</a>; see the <a href=\"https://spaa.acm.org/spaa-2027-call-for-papers/\" target=\"_blank\">official call</a> for Cycle 2",
+    "submission_requirements": "<a href=\"https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip\" target=\"_blank\">ACMart</a>, 10 pages for regular papers excluding the designated title page, references, and appendix; 3 pages for brief announcements excluding references; two submission cycles",
+    "remarks": "Part of <a href=\"https://fcrc.acm.org/\" target=\"_blank\">FCRC 2027</a>; see the <a href=\"https://spaa.acm.org/spaa-2027-call-for-papers/\" target=\"_blank\">official call</a> for Cycle 2; <a href=\"https://spaa.acm.org/spaa-2027-call-for-papers/\" target=\"_blank\">Cycle 2 rebuttal</a>: 22–24 March 2027 AoE",
     "url": "https://spaa.acm.org/",
     "notification": [
       {
@@ -7227,7 +7388,7 @@
     "start": "2027-06-06",
     "end": "2027-06-11",
     "submission_requirements": "No page limit; the abstract, table of contents, and first 12 pages should present the core contribution. Reviewers may read beyond those pages at their discretion.",
-    "remarks": "",
+    "remarks": "<a href=\"https://acm-stoc.org/stoc2027/\" target=\"_blank\">Workshop proposals</a> due 1 April 2027",
     "url": "https://acm-stoc.org/stoc2027/",
     "notification": [
       {
@@ -7860,7 +8021,7 @@
     "start": "2027-06-15",
     "end": "2027-06-18",
     "submission_requirements": "<a href=\"https://www.uni-bamberg.de/fileadmin/algok/wg2027/socg-lipics-v2021.cls\" target=\"_blank\">own format</a> with <a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, 500 lines",
-    "remarks": "Camera-ready deadline is 23:59 AoE.",
+    "remarks": "<a href=\"https://www.uni-bamberg.de/en/wg2027/call-for-papers/\" target=\"_blank\">Submission and camera-ready deadlines</a> at 23:59 AoE; arrival and welcome reception 15 June 2027; main conference 16–18 June 2027",
     "url": "https://www.uni-bamberg.de/en/wg2027/",
     "notification": [
       {
@@ -8088,107 +8249,6 @@
     "url": "",
     "notification": [],
     "final_version": [],
-    "early_registration": []
-  },
-  {
-    "acronym": "FSEN",
-    "name": "Fundamentals of Software Engineering",
-    "city": "Enschede",
-    "country": "Netherlands",
-    "timezone": "Europe/Amsterdam",
-    "deadlines": [
-      {
-        "label": "abstract submission",
-        "date": "2026-11-02"
-      },
-      {
-        "label": "full-paper submission",
-        "date": "2026-11-11"
-      }
-    ],
-    "start": "2027-05-24",
-    "end": "2027-05-25",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 16 pages full, 6 pages short, both excluding references",
-    "remarks": "",
-    "url": "https://conf.researchr.org/home/fsen-2027",
-    "notification": [
-      {
-        "label": "notification",
-        "date": "2026-12-18"
-      }
-    ],
-    "final_version": [
-      {
-        "label": "final version",
-        "date": "2027-02-22"
-      }
-    ],
-    "early_registration": []
-  },
-  {
-    "acronym": "FormaliSE",
-    "name": "Formal Methods in Software Engineering",
-    "city": "Dublin",
-    "country": "Ireland",
-    "timezone": "Europe/Dublin",
-    "deadlines": [
-      {
-        "label": "abstract submission",
-        "date": "2026-10-30"
-      },
-      {
-        "label": "full-paper submission",
-        "date": "2026-11-06"
-      }
-    ],
-    "start": "2027-04-26",
-    "end": "2027-04-27",
-    "submission_requirements": "<a href=\"https://ieee-org.widen.net/content/ssylclqqfn/original/conference-latex-template.zip\">IEEE</a>,\n            10 pages + 2p refs full or experience report,\n            4 pages + 1p refs research ideas,<br>\n            5 pages + 1p refs vision ideas,\n            4 pages tool demo",
-    "remarks": "",
-    "url": "https://2027.formalise.org/",
-    "notification": [
-      {
-        "label": "notification",
-        "date": "2027-01-11"
-      }
-    ],
-    "final_version": [
-      {
-        "label": "final version",
-        "date": "2027-01-29"
-      }
-    ],
-    "early_registration": []
-  },
-  {
-    "acronym": "AILA",
-    "name": "Artificial Intelligence Logic and Applications",
-    "city": "Belfast",
-    "country": "United Kingdom",
-    "timezone": "Europe/London",
-    "deadlines": [
-      {
-        "label": "paper submission",
-        "date": "2026-11-15"
-      }
-    ],
-    "start": "2027-04-08",
-    "end": "2027-04-10",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 15 pages excluding references",
-    "remarks": "",
-    "url": "http://ailasym.com/AILA2027/AILA2027.html",
-    "notification": [
-      {
-        "label": "notification",
-        "date": "2027-01-10"
-      }
-    ],
-    "final_version": [
-      {
-        "label": "final version",
-        "date": "2027-01-25"
-      }
-    ],
     "early_registration": []
   }
 ]
