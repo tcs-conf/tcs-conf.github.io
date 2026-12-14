@@ -1119,14 +1119,29 @@
     "city": "Palermo",
     "country": "Italy",
     "timezone": "Europe/Paris",
-    "deadlines": [],
+      "deadlines": [
+          {
+              "label": "full-paper submission",
+              "date": "2027-02-01"
+          }
+      ],
     "start": "2027-06-07",
     "end": "2027-06-09",
-    "submission_requirements": "",
+      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 15 pages",
     "remarks": "",
-    "url": "no-webpage-yet.html",
-    "notification": [],
-    "final_version": [],
+    "url": "https://ciac2027.unipa.it/",
+      "notification": [
+          {
+              "label": "notification",
+              "date": "2027-03-12"
+          }
+      ],
+      "final_version": [
+          {
+              "label": "final version",
+              "date": "2027-04-02"
+          }
+      ],
     "early_registration": []
   },
   {
@@ -2090,14 +2105,29 @@
     "city": "Saskatoon, Saskatchewan",
     "country": "Canada",
     "timezone": "America/Regina",
-    "deadlines": [],
+      "deadlines": [
+          {
+              "label": "submission",
+              "date": "2027-03-25"
+          }
+      ],
     "start": "2027-07-27",
     "end": "2027-07-30",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>",
+      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 12 pages excluding references",
     "remarks": "",
     "url": "https://www.cs.usask.ca/DLT2027/",
-    "notification": [],
-    "final_version": [],
+      "notification": [
+          {
+              "label": "notification",
+              "date": "2027-05-06"
+          }
+      ],
+      "final_version": [
+          {
+              "label": "final version",
+              "date": "2027-05-20"
+          }
+      ],
     "early_registration": []
   },
   {
@@ -2467,14 +2497,41 @@
     "city": "Vienna",
     "country": "Austria",
     "timezone": "Europe/Vienna",
-    "deadlines": [],
+      "deadlines": [
+          {
+              "label": "winter cycle submission",
+              "date": "2027-01-08"
+          },
+          {
+              "label": "spring cycle submission",
+              "date": "2027-04-20"
+          }
+      ],
     "start": "2027-09-13",
     "end": "2027-09-15",
-    "submission_requirements": "",
+      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 16 pages excluding references",
     "remarks": "workshops 16–17 September 2027",
     "url": "https://www.esorics2027.org/",
-    "notification": [],
-    "final_version": [],
+      "notification": [
+          {
+              "label": "winter cycle notification",
+              "date": "2027-03-10"
+          },
+          {
+              "label": "spring cycle notification",
+              "date": "2027-06-12"
+          }
+      ],
+      "final_version": [
+          {
+              "label": "winter cycle final version",
+              "date": "2027-03-24"
+          },
+          {
+              "label": "spring cycyle final version",
+              "date": "2027-06-26"
+          }
+      ],
     "early_registration": []
   },
   {
@@ -3141,14 +3198,33 @@
     "city": "Athens",
     "country": "Greece",
     "timezone": "Europe/Athens",
-    "deadlines": [],
+      "deadlines": [
+          {
+              "label": "abstract submission",
+              "date": "2027-04-08"
+          },
+          {
+              "label": "paper submission",
+              "date": "2027-04-15"
+          }
+      ],
     "start": "2027-10-18",
     "end": "2027-10-22",
-    "submission_requirements": "",
+      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>double-blind</b>, 15 pages regular &amp; long tool &amp; case studies, 6 pages short, all excluding references",
     "remarks": "Co-located with <a href=\"https://fmics.inria.fr/\" target=\"_blank\">FMICS</a>; special Tests and Proofs (TAP) track",
     "url": "https://conf.researchr.org/home/fm-2027",
-    "notification": [],
-    "final_version": [],
+      "notification": [
+          {
+              "label": "notification",
+              "date": "2027-07-01"
+          }
+      ],
+      "final_version": [
+          {
+              "label": "final version",
+              "date": "2027-07-29"
+          }
+      ],
     "early_registration": []
   },
   {
@@ -7452,13 +7528,27 @@
     "city": "Marseille",
     "country": "France",
     "timezone": "Europe/Paris",
-    "deadlines": [],
+      "deadlines": [
+          {
+              "label": "abstract submission",
+              "date": "2027-05-17"
+          },
+          {
+              "label": "full-paper submission",
+              "date": "2027-05-24"
+          }
+      ],
     "start": "2027-09-29",
     "end": "2027-10-01",
-    "submission_requirements": "",
+      "submission_requirements": "15 pages regular, 9 pages system descriptions, user experiences, case studies, and domain models; bothe excluding references",
     "remarks": "co-located with <a href=\"https://tableaux-frocos27.lis-lab.fr/frocos/index.html\" target=\"_blank\">FroCoS 2027</a>; <a href=\"https://resources.illc.uva.nl/LogicList/newsitem.php?id=12683\" target=\"_blank\">Workshop proposals</a> due 15 January 2027",
     "url": "https://tableaux-frocos27.lis-lab.fr/tableaux/",
-    "notification": [],
+      "notification": [
+          {
+              "label": "notification",
+              "date": "2027-07-05"
+          }
+      ],
     "final_version": [],
     "early_registration": []
   },
