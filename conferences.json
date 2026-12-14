@@ -2175,7 +2175,7 @@
     ],
     "start": "2027-07-12",
     "end": "2027-07-16",
-    "submission_requirements": "",
+      "submission_requirements": "EC27 LaTeX style not available yet, <b>double-blind</b>, 18 pages excluding references",
     "remarks": "<a href=\"https://ec27.sigecom.org/call-for-contributions-acm/papers/\" target=\"_blank\">Paper and mandatory summary</a> due at 23:59",
     "url": "https://ec27.sigecom.org/",
     "notification": [
