@@ -1000,8 +1000,8 @@
         ],
         "start": "2027-07-19",
         "end": "2027-07-22",
-        "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, no page limit, but only first 10 pages read;  AI-use statement is required; 25–30 minute talk video is due within one week of the paper deadline",
-        "remarks": "",
+        "submission_requirements": "<b>Non-anonymous</b>; single-column, at least 11-point type, 1-inch margins, and single spacing. No page limit; summarize the main contributions in the first 10 pages. Material beyond those pages, other than the abstract and references, is reviewed at the committee’s discretion. Maximum 3 submissions per author (1 for PC members). AI-use statement required; 25–30 minute talk video due within one week of the paper deadline.",
+        "remarks": "Submissions will be posted publicly; <a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a> is for proceedings, not the initial submission.",
         "url": "https://computationalcomplexity.org/Archive/2027/cfp.html",
         "notification": [
             {
@@ -1319,7 +1319,7 @@
     ],
     "start": "2027-06-28",
     "end": "2027-07-02",
-    "submission_requirements": "<a href=\"https://proceedings.mlr.press/spec.html\" target=\"_blank\">PMLR</a>, <b>double-blind</b>, 12 pages",
+    "submission_requirements": "<a href=\"https://proceedings.mlr.press/spec.html\" target=\"_blank\">PMLR</a>, <b>double-blind</b>, 12 pages for the main body excluding references, appendices, and special sections such as ethics or AI statements; no page limit for references or appendices.",
     "remarks": "<a href=\"https://learningtheory.org/colt2027/\" target=\"_blank\">Review schedule</a>: reviews released 29 March 2027, initial author response due 2 April 2027",
     "url": "https://learningtheory.org/colt2027/",
     "notification": [
@@ -1488,8 +1488,8 @@
     ],
     "start": "2027-06-01",
     "end": "2027-06-04",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 15 pages long, 8 pages short, both excluding references",
-    "remarks": "<a href=\"https://sites.google.com/view/cpaior2027/call-for-papers\" target=\"_blank\">Rebuttal</a>: 26–29 January 2027; separate extended-abstract submission due 25 March 2027",
+    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>single-blind</b>, 15 pages long, 8 pages short, both excluding references",
+    "remarks": "<a href=\"https://sites.google.com/view/cpaior2027/call-for-papers\" target=\"_blank\">Rebuttal</a>: 26–29 January 2027; extended abstracts due 25 March 2027, decisions 9 April 2027 (1–2 pages, normally poster-only, posted online but not published in the LNCS proceedings; name any other venue where the work was submitted or published).",
     "url": "https://sites.google.com/view/cpaior2027/",
     "notification": [
       {
@@ -2509,8 +2509,8 @@
       ],
     "start": "2027-09-13",
     "end": "2027-09-15",
-      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, 16 pages excluding references",
-    "remarks": "workshops 16–17 September 2027",
+      "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>single-blind</b>, 16 pages excluding references and clearly marked appendices, 20 pages maximum overall.",
+    "remarks": "workshops 16–17 September 2027; <a href=\"https://www.esorics2027.org/call-for/papers\" target=\"_blank\">Registration</a> is due on the camera-ready date for each cycle.",
     "url": "https://www.esorics2027.org/",
       "notification": [
           {
@@ -2528,7 +2528,7 @@
               "date": "2027-03-24"
           },
           {
-              "label": "spring cycyle final version",
+              "label": "spring cycle final version",
               "date": "2027-06-26"
           }
       ],
@@ -3865,17 +3865,25 @@
       {
         "label": "Track B round 1 submission",
         "date": "2026-09-15"
+      },
+      {
+        "label": "Track A submission",
+        "date": "2027-02-10"
       }
     ],
     "start": "2027-07-05",
     "end": "2027-07-09",
-    "submission_requirements": "<b>valid only for Track B:</b> <a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, no page limit; two submission cycles",
-    "remarks": "Round 2 for Track B (the only round for Track A): deadline TBA. The 8 December notification is for Track B round 1. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
+    "submission_requirements": "<b>valid only for Track B:</b> <a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, no page limit; two submission cycles<br><a href=\"https://2027.icalp.org/track-a/\" target=\"_blank\">Track A</a>: anonymous submissions (author names visible to the chairs); single-column, no page limit, main contributions in the first 10 pages after the title page. The per-author submission cap is 2.5, counting each paper as 1/k for each of its k authors. Authors are expected to help with reviewing. An AI methodology section is required even if no AI was used. Submission requires consent to AI-assisted review, including third-party tools.",
+    "remarks": "<a href=\"https://2027.icalp.org/track-b/\" target=\"_blank\">Track B round 2</a>: dates TBA. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
     "url": "https://icalp.uj.edu.pl/",
     "notification": [
       {
         "label": "Track B round 1 notification",
         "date": "2026-12-08"
+      },
+      {
+        "label": "Track A notification",
+        "date": "2027-04-20"
       }
     ],
     "final_version": [],
@@ -4219,7 +4227,7 @@
     ],
     "start": "2027-07-31",
     "end": "2027-08-06",
-      "submission_requirements": "<a href=\"https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip\" target=\"_blank\">ICML format</a>, 8 pages excluding references",
+      "submission_requirements": "<a href=\"https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip\" target=\"_blank\">ICML format</a>, <b>double-blind</b>, 8 pages for the main paper, excluding references, impact statement, and appendices. <a href=\"https://icml.cc/Conferences/2027/CallForPapers\" target=\"_blank\">AI disclosure and reciprocal reviewing</a>: all papers require an AI disclosure statement outside the page limit. Authors generally must name one eligible coauthor as a reciprocal reviewer, with an exception for teams without an eligible reviewer. Caps apply: 20 submissions and 6 reciprocal-review designations per author; authors on 3 or more submissions must serve on the program committee.",
     "remarks": "Main conference 2–4 August 2027",
     "url": "https://icml.cc/Conferences/2027/",
     "notification": [
@@ -6060,7 +6068,7 @@
     ],
     "start": "2027-06-21",
     "end": "2027-06-25",
-    "submission_requirements": "Named submissions, publicly posted by the organizers; 15 pages regular (excluding references and appendix), 5 pages for brief announcements (including references)",
+    "submission_requirements": "Named submissions, publicly posted by the organizers; 15 pages regular (excluding references and appendix), 5 pages for brief announcements (including references); <a href=\"https://www.podc.org/podc2027/call-for-papers/\" target=\"_blank\">AI policy</a>: disclose substantive use at submission and at the end of the paper. Describe research use in the methodology. Minor copyediting is exempt.",
     "remarks": "<a href=\"https://www.podc.org/podc2027/call-for-workshops-and-tutorials/\" target=\"_blank\">Workshop/tutorial proposals</a>: 15 December 2026 and 28 February 2027",
     "url": "https://www.podc.org/podc2027/",
     "notification": [],
@@ -6649,13 +6657,13 @@
     "deadlines": [
       {
         "label": "submission",
-        "date": "2026-12-08"
+        "date": "2026-12-15"
       }
     ],
     "start": "2027-06-30",
     "end": "2027-07-02",
     "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>,\n15 pages excluding references regular, \n5 pages + \n1 page references brief announcements; <b>double-blind</b>",
-    "remarks": "<a href=\"https://easychair.org/cfp/SAND2027\" target=\"_blank\">Rejected regular papers</a> are considered for brief announcements unless authors opt out on the first page",
+    "remarks": "<a href=\"https://easychair.org/cfp/SAND2027\" target=\"_blank\">Rejected regular papers</a> are considered for brief announcements unless authors opt out on the first page; see the <a href=\"https://dmatheorynet.blogspot.com/2026/12/dmanet-sand-2027-deadline-extension.html\" target=\"_blank\">organizers’ deadline extension</a>.",
     "url": "https://sand2027.cs.upb.de/",
     "notification": [
       {
