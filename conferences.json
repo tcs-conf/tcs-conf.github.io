@@ -3867,13 +3867,13 @@
         "date": "2026-09-15"
       },
       {
-        "label": "Track A submission",
+        "label": "Track A and track B round 2 submission",
         "date": "2027-02-10"
       }
     ],
     "start": "2027-07-05",
     "end": "2027-07-09",
-    "submission_requirements": "<b>valid only for Track B:</b> <a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, no page limit; two submission cycles<br><a href=\"https://2027.icalp.org/track-a/\" target=\"_blank\">Track A</a>: anonymous submissions (author names visible to the chairs); single-column, no page limit, main contributions in the first 10 pages after the title page. The per-author submission cap is 2.5, counting each paper as 1/k for each of its k authors. Authors are expected to help with reviewing. An AI methodology section is required even if no AI was used. Submission requires consent to AI-assisted review, including third-party tools.",
+      "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, no page limit,  main contributions in the first 10 pages after the title page.<br>The per-author submission cap is 2.5, counting each paper as 1/k for each of its k authors. An AI methodology section is required even if no AI was used. Submission requires consent to AI-assisted review, including third-party tools.",
     "remarks": "<a href=\"https://2027.icalp.org/track-b/\" target=\"_blank\">Track B round 2</a>: dates TBA. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
     "url": "https://icalp.uj.edu.pl/",
     "notification": [
@@ -3882,7 +3882,7 @@
         "date": "2026-12-08"
       },
       {
-        "label": "Track A notification",
+        "label": "Track A and track B round 2 notification",
         "date": "2027-04-20"
       }
     ],
