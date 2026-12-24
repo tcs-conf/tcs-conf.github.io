@@ -18,7 +18,7 @@
     "start": "2027-02-16",
     "end": "2027-02-23",
     "submission_requirements": "",
-    "remarks": "31 July 2026 deadline for supplementary material",
+    "remarks": "31 July 2026 deadline for supplementary material; <a href=\"https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/\" target=\"_blank\">Registration cutoff</a>: 23:59 EST.",
     "url": "https://aaai.org/conference/aaai/aaai-27/",
     "notification": [
       {
@@ -30,12 +30,7 @@
         "date": "2026-11-30"
       }
     ],
-    "final_version": [
-      {
-        "label": "final version",
-        "date": "2026-12-14"
-      }
-    ],
+    "final_version": [],
     "early_registration": [
       {
         "label": "early registration",
@@ -85,8 +80,8 @@
     ],
     "start": "2027-05-03",
     "end": "2027-05-07",
-    "submission_requirements": "<a href=\"https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas_2027_template.zip\">own format</a>, 8 pages main track, 4 pages Blue Sky ideas;<br> first deadline/notification for main track, second for Blue Sky ideas",
-    "remarks": "<a href=\"https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/\" target=\"_blank\">Separate AAAI fast track</a>: 11 December 2026, for relevant papers rejected from the AAAI Main Technical Track with all human review scores at least 5",
+    "submission_requirements": "<a href=\"https://warwick.ac.uk/fac/sci/dcs/aamas2027/aamas_2027_template.zip\">own format</a>, 8 pages main track, 4 pages Blue Sky ideas",
+    "remarks": "<a href=\"https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-aaai-fast-track/\" target=\"_blank\">AAAI fast track</a>: 11 December 2026.",
     "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
     "notification": [
       {
@@ -98,7 +93,16 @@
         "date": "2027-01-21"
       }
     ],
-    "final_version": [],
+    "final_version": [
+      {
+        "label": "main track final version",
+        "date": "2027-01-25"
+      },
+      {
+        "label": "blue-sky ideas final version",
+        "date": "2027-02-11"
+      }
+    ],
     "early_registration": []
   },
   {
@@ -2195,27 +2199,41 @@
     "timezone": "Europe/Athens",
     "deadlines": [
       {
+        "label": "abstract submission and author declaration",
+        "date": "2027-04-26"
+      },
+      {
         "label": "full-paper submission",
-        "date": "2027-04-14"
+        "date": "2027-04-30"
       }
     ],
     "start": "2027-10-02",
     "end": "2027-10-07",
-    "submission_requirements": "",
-    "remarks": "<a href=\"https://ecai2027.org/\" target=\"_blank\">Rebuttal</a>: 15–18 June 2027",
+    "submission_requirements": "<a href=\"https://ecai2027.org/calls/main-track.html\" target=\"_blank\">Main track</a>: <b>double-blind</b>, 7+2 pages; author list fixed at abstract deadline.",
+    "remarks": "<a href=\"https://ecai2027.org/important-dates.html\" target=\"_blank\">Author response</a>: 26–30 June 2027.",
     "url": "https://ecai2027.org/",
     "notification": [
       {
         "label": "phase-1 notification",
-        "date": "2027-05-15"
+        "date": "2027-06-11"
       },
       {
         "label": "final notification",
-        "date": "2027-07-15"
+        "date": "2027-07-16"
       }
     ],
-    "final_version": [],
-    "early_registration": []
+    "final_version": [
+      {
+        "label": "final version",
+        "date": "2027-08-27"
+      }
+    ],
+    "early_registration": [
+      {
+        "label": "early registration",
+        "date": "2027-08-10"
+      }
+    ]
   },
   {
     "acronym": "ECCO",
@@ -3073,7 +3091,7 @@
     ],
     "start": "2027-09-12",
     "end": "2027-09-15",
-    "submission_requirements": "<a href=\"https://2027.fedcsis.org/resources/latex.zip\">own format</a>",
+    "submission_requirements": "<a href=\"https://2027.fedcsis.org/resources/latex.zip\">own format</a>; <a href=\"https://roadef.org/app/posts/3e413720-2b7b-410f-89cd-fc246772eac6\" target=\"_blank\">CO27 full papers</a>: 14 May at 23:59:59 HST.",
     "remarks": "",
     "url": "https://2027.fedcsis.org/",
     "notification": [
@@ -3738,7 +3756,7 @@
     ],
     "start": "2027-07-12",
     "end": "2027-07-16",
-    "submission_requirements": "<a href=\"https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip\" target=\"_blank\">ACMart</a>, <b>double-blind</b>, 8 pages excluding references full; <a href=\"https://gecco-2027.sigevo.org/call-for-papers\" target=\"_blank\">Runnable-code pilot</a>: papers whose main results depend on code are expected to include runnable code to reproduce those results for peer review; submission details to follow",
+    "submission_requirements": "<a href=\"https://portalparts.acm.org/hippo/latex_templates/acmart-primary.zip\" target=\"_blank\">ACMart</a>, <b>double-blind</b>, 8 pages excluding references full; <a href=\"https://gecco-2027.sigevo.org/Conference%2BIntegrity%2Band%2BReproducibility%3A%2BGuidance%2Bfor%2BAuthors\" target=\"_blank\">Code policy</a>: submit runnable code if central; upload a justification if not central or if code cannot be shared.",
     "remarks": "<a href=\"https://gecco-2027.sigevo.org/Call%2Bfor%2BPapers\" target=\"_blank\">Poster-only submission</a> by 25 January 2027, 4 pages including references, no advance abstract; presenter registration by 10 May 2027; <a href=\"https://gecco-2027.sigevo.org/Competition%2BProposals\" target=\"_blank\">Competition proposals</a> due 15 December 2026, decisions 8 January 2027",
     "url": "https://gecco-2027.sigevo.org/",
     "notification": [
@@ -3873,8 +3891,8 @@
     ],
     "start": "2027-07-05",
     "end": "2027-07-09",
-      "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, no page limit,  main contributions in the first 10 pages after the title page.<br>The per-author submission cap is 2.5, counting each paper as 1/k for each of its k authors. An AI methodology section is required even if no AI was used. Submission requires consent to AI-assisted review, including third-party tools.",
-    "remarks": "<a href=\"https://2027.icalp.org/track-b/\" target=\"_blank\">Track B round 2</a>: dates TBA. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
+      "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, single column; main results in first 10 pages after title page. Cap 2.5 fractional submissions/author; AI methodology statement and AI-review consent required.",
+    "remarks": "<a href=\"https://2027.icalp.org/track-b/\" target=\"_blank\">Track B round 2</a>: rebuttal 1–5 April 2027; no round 1 resubmissions. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
     "url": "https://icalp.uj.edu.pl/",
     "notification": [
       {
@@ -4227,8 +4245,8 @@
     ],
     "start": "2027-07-31",
     "end": "2027-08-06",
-      "submission_requirements": "<a href=\"https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip\" target=\"_blank\">ICML format</a>, <b>double-blind</b>, 8 pages for the main paper, excluding references, impact statement, and appendices. <a href=\"https://icml.cc/Conferences/2027/CallForPapers\" target=\"_blank\">AI disclosure and reciprocal reviewing</a>: all papers require an AI disclosure statement outside the page limit. Authors generally must name one eligible coauthor as a reciprocal reviewer, with an exception for teams without an eligible reviewer. Caps apply: 20 submissions and 6 reciprocal-review designations per author; authors on 3 or more submissions must serve on the program committee.",
-    "remarks": "Main conference 2–4 August 2027",
+      "submission_requirements": "<a href=\"https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip\" target=\"_blank\">ICML format</a>, <b>double-blind</b>, 8 main pages; <a href=\"https://icml.cc/Conferences/2027/CallForPapers\" target=\"_blank\">AI disclosure and reciprocal review</a> required; $20 fee by 28 January unless waived (discounts available).",
+    "remarks": "Main conference 2–4 August 2027; <a href=\"https://icml.cc/Conferences/2027/ContributionTypes\" target=\"_blank\">Theory contribution type</a>.",
     "url": "https://icml.cc/Conferences/2027/",
     "notification": [
       {
@@ -4425,8 +4443,8 @@
     ],
     "start": "2027-08-07",
     "end": "2027-08-13",
-    "submission_requirements": "<a href=\"https://www.ijcai.org/authors_kit\" target=\"_blank\">own format</a>, 7 pages body + 2 pages references",
-    "remarks": "<a href=\"https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/\" target=\"_blank\">Main track</a>: author information due 11 January 2027; payment for non-primary papers due 18 January 2027",
+    "submission_requirements": "<a href=\"https://www.ijcai.org/authors_kit\" target=\"_blank\">own format</a>, <b>double-blind</b>, 7+2 pages (references and permitted statements); separate anonymized supplement, max 50 MB.",
+    "remarks": "<a href=\"https://2027.ijcai.org/ijcai-2027-submission-process/\" target=\"_blank\">By 11 January</a>: all authors register and validate ORCID; main track designates a reviewer or requests exemption. Non-primary fee due 18 January.",
     "url": "https://2027.ijcai.org/",
     "notification": [
       {
@@ -4985,7 +5003,7 @@
     ],
     "start": "2027-06-21",
     "end": "2027-06-25",
-    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>double-blind</b>, 12 pages excluding references",
+    "submission_requirements": "<a href=\"llncs2e.zip\">LNCS</a>, <b>double-blind</b>, 12 pages excluding references; <a href=\"https://kam.mff.cuni.cz/conferences/iwoca27/cfp.html\" target=\"_blank\">AI Use Statement</a> before references for any AI use, including grammar checks (tool/version).",
     "remarks": "Main conference 21–23 June 2027; workshop 24–25 June 2027; <a href=\"https://kam.mff.cuni.cz/conferences/iwoca27/\" target=\"_blank\">Late registration</a> closes 15 June 2027",
     "url": "https://kam.mff.cuni.cz/conferences/iwoca27/",
     "notification": [
@@ -5150,14 +5168,14 @@
     "acronym": "LAGOS",
     "name": "Latin-American Algorithms, Graphs and Optimization Symposium",
     "city": "",
-    "country": "",
+    "country": "Chile",
     "timezone": "",
     "deadlines": [],
-    "start": "",
-    "end": "",
+    "start": "2027-11-29",
+    "end": "2027-12-03",
     "submission_requirements": "",
     "remarks": "",
-    "url": "",
+    "url": "https://eventos.cmm.uchile.cl/lagos2027/",
     "notification": [],
     "final_version": [],
     "early_registration": []
