@@ -3382,6 +3382,44 @@
     "early_registration": []
   },
   {
+    "acronym": "FORC",
+    "name": "Symposium on Foundations of Responsible Computing",
+    "city": "Stanford, California",
+    "country": "USA",
+    "timezone": "America/Los_Angeles",
+    "deadlines": [
+      {
+        "label": "round 1 full-paper submission",
+        "date": "2026-11-11"
+      },
+      {
+        "label": "round 2 full-paper submission",
+        "date": "2027-02-17"
+      },
+      {
+        "label": "highlights nomination",
+        "date": "2027-02-17"
+      }
+    ],
+    "start": "2027-06-02",
+    "end": "2027-06-04",
+    "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a> recommended, <b>single-blind</b>; reviewers read the first 10 pages excluding references.",
+    "remarks": "Highlights nominations: at most 1 page.",
+    "url": "https://responsiblecomputing.org/forc-2027-call-for-papers/",
+    "notification": [
+      {
+        "label": "round 1 notification",
+        "date": "2026-12-23"
+      },
+      {
+        "label": "round 2 notification",
+        "date": "2027-03-31"
+      }
+    ],
+    "final_version": [],
+    "early_registration": []
+  },
+  {
     "acronym": "FormaliSE",
     "name": "Formal Methods in Software Engineering",
     "city": "Dublin",
@@ -3892,7 +3930,7 @@
     "start": "2027-07-05",
     "end": "2027-07-09",
       "submission_requirements": "<a href=\"https://submission.dagstuhl.de/series/details/5#author\" target=\"_blank\">LIPIcs</a>, <b>double-blind</b>, single column; main results in first 10 pages after title page. Cap 2.5 fractional submissions/author; AI methodology statement and AI-review consent required.",
-    "remarks": "<a href=\"https://2027.icalp.org/track-b/\" target=\"_blank\">Track B round 2</a>: rebuttal 1–5 April 2027; no round 1 resubmissions. <a href=\"https://theory.report/index#:~:text=Workshop%20proposal%20deadline%3A%2022%20February%202027\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
+    "remarks": "<a href=\"https://2027.icalp.org/track-b/\" target=\"_blank\">Track B round 2</a>: rebuttal 1–5 April 2027; no round 1 resubmissions. <a href=\"https://2027.icalp.org/workshops/\" target=\"_blank\">Workshop proposals</a> due 22 February 2027, decisions 1 March 2027; workshops 4 July 2027",
     "url": "https://icalp.uj.edu.pl/",
     "notification": [
       {
@@ -4245,7 +4283,7 @@
     ],
     "start": "2027-07-31",
     "end": "2027-08-06",
-      "submission_requirements": "<a href=\"https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip\" target=\"_blank\">ICML format</a>, <b>double-blind</b>, 8 main pages; <a href=\"https://icml.cc/Conferences/2027/CallForPapers\" target=\"_blank\">AI disclosure and reciprocal review</a> required; $20 fee by 28 January unless waived (discounts available).",
+      "submission_requirements": "<a href=\"https://media.icml.cc/Conferences/ICML2027/styles/icml2027.zip\" target=\"_blank\">ICML format</a>, <b>double-blind</b>, 8 main pages; <a href=\"https://icml.cc/Conferences/2027/CallForPapers\" target=\"_blank\">AI disclosure</a> required; by 14 January, finalize authors and <a href=\"https://icml.cc/Conferences/2027/ReciprocalReviewingAndSubmissionQuotas\" target=\"_blank\">name an eligible coauthor as reviewer</a> unless none qualifies; $20 fee by 28 January unless waived (discounts available).",
     "remarks": "Main conference 2–4 August 2027; <a href=\"https://icml.cc/Conferences/2027/ContributionTypes\" target=\"_blank\">Theory contribution type</a>.",
     "url": "https://icml.cc/Conferences/2027/",
     "notification": [
@@ -4443,8 +4481,8 @@
     ],
     "start": "2027-08-07",
     "end": "2027-08-13",
-    "submission_requirements": "<a href=\"https://www.ijcai.org/authors_kit\" target=\"_blank\">own format</a>, <b>double-blind</b>, 7+2 pages (references and permitted statements); separate anonymized supplement, max 50 MB.",
-    "remarks": "<a href=\"https://2027.ijcai.org/ijcai-2027-submission-process/\" target=\"_blank\">By 11 January</a>: all authors register and validate ORCID; main track designates a reviewer or requests exemption. Non-primary fee due 18 January.",
+    "submission_requirements": "<a href=\"https://www.ijcai.org/authors_kit\" target=\"_blank\">own format</a>, <b>double-blind</b>, 7+2 pages (references and permitted statements); separate anonymized supplement, max 50 MB. <a href=\"https://2027.ijcai.org/ijcai-2027-submission-process/\" target=\"_blank\">By 11 January</a>: all authors register and validate ORCID; main track designates a reviewer or requests exemption.",
+    "remarks": "Non-primary fee due 18 January.",
     "url": "https://2027.ijcai.org/",
     "notification": [
       {
